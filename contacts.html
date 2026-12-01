@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — связь с Дианой Закаевой по учебным проектам</title>
+    <meta name="description" content="Контактная страница учебного сайта Дианы Закаевой. Здесь можно оставить сообщение через форму обратной связи.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="card">
+        <div class="card-body">
+            <nav class="top-nav">
+                <a href="index.html">Главная</a>
+                <a href="about.html">О себе</a>
+                <a href="projects.html">Проекты</a>
+                <a href="contacts.html" class="active">Контакты</a>
+            </nav>
+
+            <header class="profile">
+                <h1>Контакты</h1>
+                <p class="subtitle">Связь по учебным и проектным вопросам</p>
+            </header>
+
+            <section class="section">
+                <h2>Где меня найти</h2>
+                <p>
+                    Этот сайт размещен на GitHub Pages в рамках лабораторной работы по информационным технологиям.
+                    Если нужно связаться по учебным заданиям или обсудить проект, можно воспользоваться формой ниже.
+                </p>
+                <div class="tags">
+                    <span class="tag">GitHub Pages</span>
+                    <span class="tag">Информационные технологии</span>
+                    <span class="tag">2026</span>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Написать сообщение</h2>
+                <form class="simple-form" id="feedbackForm">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Ваш e-mail" required>
+                    <textarea rows="3" placeholder="Текст сообщения..." required></textarea>
+                    <button type="submit">Отправить</button>
+                    <p id="formStatus"></p>
+                </form>
+            </section>
+        </div>
+
+        <footer class="footer">
+            <p>• Москва 2026</p>
+        </footer>
+    </main>
+    <script src="js/main.js"></script>
+</body>
+</html>
